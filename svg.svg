@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" aria-labelledby="svg"><title>An SVG of SVG</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" aria-labelledby="svg"><title id="svg">An SVG of SVG</title>
   <defs>
    <style>
 /* <![CDATA[ */
