@@ -60,3 +60,6 @@ Also available at:
 * [funintablet](https://www.funintablet.com/game.html?g=385)
 * [io.lol](https://games.io.lol/scoundretscii/)
 * [is-on-the-web](https://scoundretscii.is-on-the-web.com/)
+
+## Licenses
+The repository's root license is [CC0 1.0](LICENSE). Original creative works in [`di/`](di/) are separately licensed under [CC BY-SA 4.0](di/LICENSE).
